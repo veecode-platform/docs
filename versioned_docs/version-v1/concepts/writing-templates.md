@@ -292,7 +292,7 @@ output:
 
 ## Complete example
 
-A template that creates a Node.js service on GitHub, registers it in the catalog, and notifies the owner. Based directly on the [template-nodejs example](https://github.com/veecode-platform/devportal-base/blob/main/examples/template-nodejs/template.yaml) that ships with VeeCode DevPortal.
+A template that creates a Node.js service on GitHub, registers it in the catalog, and notifies the owner. Based directly on the template-nodejs example that ships with VeeCode DevPortal.
 
 ```yaml
 apiVersion: scaffolder.backstage.io/v1beta3

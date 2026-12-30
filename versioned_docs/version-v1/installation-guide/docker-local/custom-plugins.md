@@ -115,7 +115,7 @@ Dynamic plugins require a special kind of packaging. All DevPortal pre-installed
 
 ## Examples
 
-We have published several dynamic plugins examples on GitHub. Check the [OCI plugins guide](https://github.com/veecode-platform/devportal-distro/blob/main/docs/OCI_PLUGINS.md) in the distro repository for OCI registry usage examples.
+We have published several dynamic plugins examples on GitHub. Check the OCI plugins guide in the distro repository for OCI registry usage examples.
 
 ## Viewing Available Plugins
 
