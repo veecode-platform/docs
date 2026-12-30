@@ -6,8 +6,6 @@ title: Git Providers
 
 import auth3 from "/img/AWSconfiguration/auth3.png"
 import auth4 from "/img/AWSconfiguration/auth4.png"
-import OAuth from "/img/AWSconfiguration/OAuth.png"
-import choose from "/img/AWSconfiguration/choose.png"
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -77,14 +75,6 @@ For the full integration and operation of the DevPortal with GitHub, you should 
 
 ::: -->
 
-
-<!-- **Esclarecer com Luan essa etapa.**
-1. Select "OAuth Apps" in  ["Developer Settings"](https://github.com/settings/developers) and then choose or criate the "OAuth App" for DevPortal authentication
-
-<div style={{display: "flex", justifyContent: "space-between", gap:"1rem"}}>
-  <img src={OAuth} alt="OAuth.png" width="35%" />
-  <img src={choose} width="75%" />
-</div> -->
 
   <!-- </TabItem> -->
   <TabItem value="GitLab" label="GitLab">

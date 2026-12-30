@@ -45,7 +45,7 @@ To see all currently loaded actions in a running instance, open `/create/actions
 | `veecode:kong:deck:generate` | Converts an OpenAPI spec to a Kong declarative config using decK | `@veecode-platform/plugin-scaffolder-backend-module-kong` |
 | `veecode:kong:deck:sync` | Syncs a Kong declarative config to a running Kong Gateway | `@veecode-platform/plugin-scaffolder-backend-module-kong` |
 
-Source: [Backstage built-in actions](https://backstage.io/docs/features/software-templates/builtin-actions) · [Roadie scaffolder actions](https://github.com/RoadieHQ/roadie-backstage-plugins/tree/main/plugins/scaffolder-actions) · [VeeCode OpenAPI template](https://github.com/veecode-platform/devportal-base/blob/main/examples/template-openapi/template.yaml)
+Source: [Backstage built-in actions](https://backstage.io/docs/features/software-templates/builtin-actions) · [Roadie scaffolder actions](https://github.com/RoadieHQ/roadie-backstage-plugins/tree/main/plugins/scaffolder-actions) · VeeCode OpenAPI template
 
 ---
 
@@ -445,7 +445,7 @@ These actions drive Kong Gateway configuration through the [decK CLI](https://do
     deckTag: ${{ parameters.name }}
 ```
 
-Source: [VeeCode OpenAPI template](https://github.com/veecode-platform/devportal-base/blob/main/examples/template-openapi/template.yaml)
+Source: VeeCode OpenAPI template
 
 ---
 
@@ -453,6 +453,6 @@ Source: [VeeCode OpenAPI template](https://github.com/veecode-platform/devportal
 
 - [Backstage: Built-in actions](https://backstage.io/docs/features/software-templates/builtin-actions) — official upstream reference
 - [Roadie scaffolder actions](https://github.com/RoadieHQ/roadie-backstage-plugins/tree/main/plugins/scaffolder-actions) — source for `roadiehq:*`, `argocd:*`, `http:backstage:request`
-- [VeeCode example templates](https://github.com/veecode-platform/devportal-base/tree/main/examples) — real templates that ship with DevPortal
+- VeeCode example templates — real templates that ship with DevPortal
 - [Writing Templates](./writing-templates) — how to use these actions in a template
 - [Custom Action](../plugins/development/custom-action) — write your own action in TypeScript when nothing here fits

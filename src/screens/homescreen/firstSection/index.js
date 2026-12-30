@@ -1,6 +1,5 @@
 import React from 'react';
 import styles from './FirstSection.module.css';
-import Video from '/img/assets/devportal.mp4';
 import Poster from '/img/assets/poster.png';
 import { Button } from '../../../components';
 
@@ -9,14 +8,7 @@ const FirstSection = () => {
     <section className={styles.firstSection}>
       <article className={styles.wrapper}>
         <h1 className={styles.title}>A Tool to <span>automate OpenAPI</span> applications development </h1>
-        <video
-          className={styles.video}
-          src={Video}
-          type="video/mp4"
-          controls
-          // autoPlay
-          poster={Poster}
-           />
+        <img className={styles.video} src={Poster} alt="VeeCode Platform" />
            <Button>
             <a href="devportal/intro"> Start Now</a> 
            </Button>
