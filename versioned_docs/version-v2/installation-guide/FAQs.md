@@ -155,4 +155,4 @@ If you prefer not to use Helm, the raw `examples/deploy/k8s.yaml` in the `devpor
 
 - Container logs: `docker logs devportal`
 - Project docs: [https://docs.platform.vee.codes](https://docs.platform.vee.codes)
-- GitHub issues: [veecode-platform/devportal](https://github.com/veecode-platform/devportal)
+- GitHub issues: [veecode-platform/support](https://github.com/veecode-platform/support/issues)
